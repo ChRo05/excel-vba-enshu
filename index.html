@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Excel VBA 演習</title>
+<meta name="description" content="Excel VBA を、読んで、選んで、動かして学ぶ無料の教材。情報I編、ベーシック編、スタンダード編、ハンズオン 2 編。">
+<style>
+:root{--bg:#fff;--fg:#1d1d1f;--sub:#555;--line:#d0d4da;--card:#f6f7f9;--acc:#1a5fb4;--focus:#f0a500}
+@media (prefers-color-scheme:dark){:root:not([data-th]){--bg:#16181c;--fg:#eceef1;--sub:#aeb4bd;--line:#3a3f47;--card:#20242a;--acc:#8ab4f8}}
+:root[data-th="dark"]{--bg:#16181c;--fg:#eceef1;--sub:#aeb4bd;--line:#3a3f47;--card:#20242a;--acc:#8ab4f8}
+:root[data-th="hc"]{--bg:#000;--fg:#fff;--sub:#f0f0f0;--line:#fff;--card:#000;--acc:#ffe14d;--focus:#00e5ff}
+:root[data-th="hc"] .card{border-width:3px}
+html{font-size:17px}
+:root[data-fs="l"]{font-size:20px}
+:root[data-fs="xl"]{font-size:23px}
+:root[data-sp="wide"] body{line-height:2.15;letter-spacing:.06em;word-spacing:.16em}
+:root[data-ft="kyo"] body{font-family:"UD Digi Kyokasho N-R","UD デジタル 教科書体 N-R","UD Digi Kyokasho NK-R","UD デジタル 教科書体 NK-R","BIZ UDPGothic","BIZ UDGothic","Hiragino Sans","Meiryo","Noto Sans JP",sans-serif}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"BIZ UDPGothic","BIZ UDGothic","Hiragino Sans","Meiryo","Noto Sans JP","Noto Sans CJK JP",sans-serif;line-height:1.75}
+.wrap{max-width:780px;margin:0 auto;padding:16px 16px 48px}
+main,li,.card{min-width:0}
+main{overflow-wrap:anywhere}
+h1{font-size:1.6rem;line-height:1.4;margin:.6em 0 .3em}
+h2{font-size:1.15rem;margin:1.8em 0 .5em}
+p{margin:.5em 0}
+a{color:var(--acc)}
+.books{list-style:none;margin:.8em 0;padding:0;display:grid;gap:.7em}
+.card{display:grid;gap:.15em;padding:.8em 1em;min-height:48px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--fg);text-decoration:none}
+.card .t{font-weight:bold;font-size:1.12rem;color:var(--acc);text-decoration:underline;text-underline-offset:.2em}
+.card .n{font-weight:bold}
+.card .d{color:var(--fg)}
+.card:hover{border-color:var(--acc)}
+a:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.notes{padding-left:1.3em}
+.notes li{margin:.35em 0}
+footer{margin-top:3em;font-size:.82rem;color:var(--sub);border-top:1px solid var(--line);padding-top:1em}
+</style>
+<script>
+try{var d=JSON.parse(localStorage.getItem("vx-display")||"{}"),r=document.documentElement;["th","fs","sp","ft"].forEach(function(k){if(typeof d[k]==="string"&&/^[a-z]+$/.test(d[k]))r.setAttribute("data-"+k,d[k])})}catch(e){}
+</script>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>Excel VBA 演習</h1>
+<p>Excel VBA を、読んで、選んで、動かして学ぶ無料の教材です。学びたい編を選んでください。</p>
+</header>
+<main>
+<h2 id="h-books">教材を選ぶ</h2>
+<ul class="books" aria-labelledby="h-books">
+<li><a class="card" href="joho1.html"><span class="t">情報I編</span><span class="n">70 問と、章末の「調べて自分で書く」11 題</span><span class="d">高校「情報I」のプログラミングと、モデル化とシミュレーションを、Excel VBA で学びます。入門から順に進めます。</span></a></li>
+<li><a class="card" href="basic.html"><span class="t">ベーシック編</span><span class="n">43 問、穴埋めの発展課題 43 問、章末 7 題</span><span class="d">マクロと VBA の考え方、マクロ記録、変数、セルの操作、ステートメント、関数、ブックとシートの操作を学びます。</span></a></li>
+<li><a class="card" href="standard.html"><span class="t">スタンダード編</span><span class="n">30 問、穴埋めの発展課題 30 問、章末 7 題、試験直前の演習</span><span class="d">プロシージャ、配列、検索、並べ替え、テーブル、エラーの処理、デバッグを学びます。30 問を通して解く演習もあります。</span></a></li>
+<li><a class="card" href="hands-on-komu.html"><span class="t">ハンズオン 校務編</span><span class="n">47 本</span><span class="d">名簿、出欠、成績、提出物など、学校の仕事を題材に、サンプルのブックで手を動かします。</span></a></li>
+<li><a class="card" href="hands-on-backoffice.html"><span class="t">ハンズオン バックオフィス編</span><span class="n">3 本</span><span class="d">請求書の作成、売上の集計、入金の突合を題材に、サンプルのブックで手を動かします。</span></a></li>
+</ul>
+<h2 id="h-notes">使う前に</h2>
+<ul class="notes" aria-labelledby="h-notes">
+<li>パソコン、タブレット、スマホのブラウザで開けます。iPhone・iPad でも、このページから開けば動きます。</li>
+<li>答えた記録は、この端末のブラウザの中だけに残ります。外へは送りません。ブラウザの記録を消すと、進み具合も消えます。</li>
+<li>コードを実際に動かす所は、Windows 版の Excel を使います。準備のしかたは、各編の目次の「はじめに」にあります。</li>
+<li>文字の大きさ、色、行間は、各編の上にある「表示の設定」で変えられます。変えた設定は、このページにも反映されます。</li>
+</ul>
+</main>
+<footer>
+<p>本教材は株式会社オデッセイコミュニケーションズおよび Microsoft Corporation とは無関係の非公式教材です。問題と解説はオリジナルとして作成しています。合格を保証するものではありません。Microsoft、Excel は米国 Microsoft Corporation の商標です。</p>
+<p>配布：学習教材コンテンツ事務局　／　版：v1.8（2026-12-30）</p>
+</footer>
+</div>
+</body>
+</html>
