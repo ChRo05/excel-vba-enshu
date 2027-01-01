@@ -21,7 +21,7 @@ Excel VBA を、読んで、選んで、動かして学ぶ無料の教材。ブ�
 | standard.html | スタンダード編：30 問、穴埋めの発展課題 30 問、章末 7 題、試験直前の演習 |
 | hands-on-komu.html | ハンズオン 校務編：47 本 |
 | hands-on-backoffice.html | ハンズオン バックオフィス編：3 本 |
-| files/ | 紙と Excel で学ぶためのファイル 7 個（下の表） |
+| files/ | 紙と Excel で学ぶためのファイル 13 個（下の表） |
 | 残タスク.md | これからやること |
 
 files/ の中身（答えの入っていないものだけ）：
@@ -29,11 +29,17 @@ files/ の中身（答えの入っていないものだけ）：
 | ファイル | 中身 |
 |---|---|
 | joho1-mondai.pdf | 情報I編　問題編 |
+| joho1-mondai-furigana.pdf | 情報I編　問題編（ふりがな付き） |
 | basic-mondai.pdf | ベーシック編　問題編 |
+| basic-mondai-furigana.pdf | ベーシック編　問題編（ふりがな付き） |
 | standard-mondai.pdf | スタンダード編　問題編 |
+| standard-mondai-furigana.pdf | スタンダード編　問題編（ふりがな付き） |
 | standard-enshu-mondai.pdf | スタンダード編　試験直前の演習（問題） |
+| standard-enshu-mondai-furigana.pdf | スタンダード編　試験直前の演習（問題）（ふりがな付き） |
 | hands-on-komu-tejun.pdf | ハンズオン 校務編　手順編 |
+| hands-on-komu-tejun-furigana.pdf | ハンズオン 校務編　手順編（ふりがな付き） |
 | hands-on-backoffice-tejun.pdf | ハンズオン バックオフィス編　手順編 |
+| hands-on-backoffice-tejun-furigana.pdf | ハンズオン バックオフィス編　手順編（ふりがな付き） |
 | kakikomi.xlsx | 書き込み用（答えを書きこむ Excel。5 つの編で 1 冊） |
 
 版：v2.3（2026-12-31）。5 つの編のファイルは、配布形式の「学習用HTML」と 1 バイトも変えていない（名前だけ英数字にした）。
@@ -48,7 +54,7 @@ files/ の中身（答えの入っていないものだけ）：
   - 申請フォーム：https://docs.google.com/forms/d/e/1FAIpQLSfnm7jP7SKlolo5CcLNoLEqWPwc0ztE_4ti5uayTK6W8-fVpA/viewform
   - このリポジトリと公開ページに載せるのは、フォームの URL だけ（解答編のファイル、Drive のリンク、答えの中身は置かない）
 - v2.3：書き込み用の Excel の「はじめに」の文を、「答え合わせ用のファイル」に直した（答え合わせ用の Excel は、申請すればだれでも受け取れるため）。5 つの編と PDF の中身は、版の数字のほかは v2.2 と同じ
-- 紙用の PDF に、ふりがなは付いていない
+- 紙用の PDF は通常版とふりがな付き版の 2 種類。ふりがな付き版はコードと図を除く。改ページの位置やページ数は通常版と異なる。
 
 ## 作り方
 
@@ -62,8 +68,8 @@ files/ の中身（答えの入っていないものだけ）：
 
 1. Drive 側で教材を作り直し、公開前の点検を全部通す
 2. 5 つの編のファイルを置きかえる。名前は変えない（URL が変わるため）
-3. index.html と files/ を作り直し、この README の版の数字を直す
-4. 点検：Drive 側の chk_site.py（入口のページ、入口で決めた設定が編に引きつがれるか、5 つの編が配布形式と同じ中身か、URL で開いたときの記録、「教材を選ぶ」で入口へ戻れるか、iPhone・iPad と同じ系統のブラウザ）、ダウンロードの 7 個が配布形式と同じ中身か、答えの入ったファイルが入っていないか、公開している Excel と PDF の中に、使う人の立場を限る言葉がないか）、chk_nav.py（移動のボタン）、chk_ruby.py（ふりがな、読み上げ、白黒反転）
+3. index.html と files/ を作り直し、この README の版の数字を直す。通常版の生成後、ふりがな付き PDF 6 冊と各リンクも更新する
+4. 点検：Drive 側の chk_site.py（入口のページ、入口で決めた設定が編に引きつがれるか、5 つの編が配布形式と同じ中身か、URL で開いたときの記録、「教材を選ぶ」で入口へ戻れるか、iPhone・iPad と同じ系統のブラウザ）、ダウンロードの 13 個が配布形式と同じ中身か、答えの入ったファイルが入っていないか、公開している Excel と PDF の中に、使う人の立場を限る言葉がないか）、chk_nav.py（移動のボタン）、chk_ruby.py（ふりがな、読み上げ、白黒反転）
 5. コミットの作成者は ChRo05
 
 ## 出典と商標
